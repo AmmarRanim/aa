@@ -1,0 +1,10 @@
+ESPRIT_API_KEY=sk-3ececa5b36f148b4ac91a352e1a438fc
+SUPABASE_DB_URL=postgresql://postgres.qujvxycroxzejicnlplf:jESiRypIcdsNhWd9@aws-1-eu-north-1.pooler.supabase.com:5432/postgres
+DEBUG=True
+ESPRIT_BASE_URL=https://tokenfactory.esprit.tn/api
+ESPRIT_MODEL=hosted_vllm/Llama-3.1-70B-Instruct
+
+# Data Agent LLM Configuration
+LLM_API_KEY=sk-3ececa5b36f148b4ac91a352e1a438fc
+LLM_BASE_URL=https://tokenfactory.esprit.tn/api
+LLM_MODEL=hosted_vllm/Llama-3.1-70B-Instruct
